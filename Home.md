@@ -1,0 +1,3 @@
+Welcome to the Hackathon wiki!
+
+This hackathon project focuses on the health of life below water. Each day, approximately 8 million pieces of plastic end up in our oceans. This is a growing problem that needs to be controlled. Our game will address this problem by creating a safe and free activity where players are made aware of the troubles marine life is facing, while also having a good time. The idea is that as players move their mouse across the screen, they can collect garbage under the sea, while simultaneously trying to avoid scooping up fish. There will also be facts about the health and safety of marine life that come up over the course of the game that will encourage the users to learn more about the topic of life below water.
